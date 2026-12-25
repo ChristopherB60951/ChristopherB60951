@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm ChristopherB60951 🍃
 
-<!--
-**ChristopherB60951/ChristopherB60951** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · English & Japanese speaker
 
-Here are some ideas to get you started:
+> Sup 🌊 Product engineer • Scala • native Polish, learning Japanese • photography ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `Bash` · `Python & PyTorch` · `Haskell` · `TypeScript` · `C` · `Java & Kotlin`
+
+### Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Who am I
+
+- 🌱 Learning Japanese and Dutch
+- 💬 Ask me about CLI design
+- 🔭 Currently building a notes app
